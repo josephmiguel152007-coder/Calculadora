@@ -19,6 +19,7 @@ def main():
             print('Opción inválida. Por favor seleccione una opción válida.')
 def mostrar_menu():
     print('\n------Calculadora------')
+    print('¿Qué operación desea realizar?')
     print('1. Sumar')
     print('2. Restar')
     print('3. Multiplicar')
